@@ -1,16 +1,19 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark-hero.svg">
+  <img alt="hero profile card" src="profile/cards/light-hero.svg">
+</picture>
 
-<!--
-**malisettimanoj-art/malisettimanoj-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark-activity.svg">
+  <img alt="activity profile card" src="profile/cards/light-activity.svg">
+</picture>
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark-stack.svg">
+  <img alt="stack profile card" src="profile/cards/light-stack.svg">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark-projects.svg">
+  <img alt="projects profile card" src="profile/cards/light-projects.svg">
+</picture>

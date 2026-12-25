@@ -1,0 +1,15 @@
+{
+  "name": "profile-cards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch-profile": "node profile/fetch.mjs",
+    "render-profile": "node profile/render.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.2.8",
+    "sharp": "^0.35.0",
+    "simple-icons": "^16.4.0",
+    "subset-font": "^2.10.0"
+  }
+}

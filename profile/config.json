@@ -1,0 +1,63 @@
+{
+  "username": "malisettimanoj-art",
+  "headerName": "MANOJ",
+  "role": "Diploma CSE student & full-stack developer building AI tools and web apps",
+  "location": "Kakinada, India",
+  "about": [
+    "Building LAB HUB portal and Manoj voice agent",
+    "Studying Linux RHCSA and Python/Flask",
+    "Shipped 3D portfolio and web prototypes",
+    "Started C and web dev fundamentals"
+  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "SQLite",
+    "MySQL",
+    "Git",
+    "Linux",
+    "Node.js",
+    "VS Code",
+    "PyQt6",
+    "C",
+    "Java"
+  ],
+  "projects": [
+    {
+      "name": "college_lab_hub",
+      "url": "https://github.com/malisettimanoj-art",
+      "description": "Role-based college lab portal built with Flask and SQLite.",
+      "language": "Python",
+      "tags": ["Flask", "SQLite", "Auth"]
+    },
+    {
+      "name": "Mark-LVI-main",
+      "url": "https://github.com/malisettimanoj-art",
+      "description": "Desktop AI voice assistant with PyQt6 and audio streaming.",
+      "language": "Python",
+      "tags": ["PyQt6", "AI", "Voice"]
+    },
+    {
+      "name": "portfolio-3d",
+      "url": "https://github.com/malisettimanoj-art",
+      "description": "Personal portfolio showcasing Diploma CSE projects and 3D CSS.",
+      "language": "HTML",
+      "tags": ["HTML5", "CSS3", "3D"]
+    },
+    {
+      "name": "web-mini-apps",
+      "url": "https://github.com/malisettimanoj-art",
+      "description": "Browser games, calculator, and typing speed test prototypes.",
+      "language": "JavaScript",
+      "tags": ["JS", "Canvas", "UI"]
+    }
+  ],
+  "links": {
+    "instagram": "https://instagram.com/",
+    "github": "https://github.com/malisettimanoj-art",
+    "linkedin": "https://linkedin.com/",
+    "email": "mailto:example@example.com"
+  }
+}
